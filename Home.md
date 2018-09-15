@@ -8,13 +8,12 @@ O Portal tem a finalidade de facilitar o acesso a determinadas informações sob
 
 > O Projeto de Pesquisa se encontra ainda em fase de desenvolvimento e por isso pode apresentar alguns bugs de aplicação. Este projeto esta sob licença e supervisão  da CPA BAY-AREA IESB OEST (http://bayareacpa.com.br/).
 
-### Tech
+### Ferramentas Utilizadas
 
-Ferramentas Utilizadas
-    • Linguagem de programação Python – versão 3 – utilizando o framework Django para o backend (parte de administração do portal, responsável pela manipulação dos dados).
-    • Framework Bootstrap – versão 3 – para o frontend (parte visual do software).
-    • Servidor Web Nginx, ferramenta responsável por fornecer as informações ao portal.
-    • Repositório de dados GitHub, onde será alocado o código fonte do sistema.
+    - Linguagem de programação Python – versão 3 – utilizando o framework Django para o backend (parte de administração do portal, responsável pela manipulação dos dados).
+    - Framework Bootstrap – versão 3 – para o frontend (parte visual do software).
+    - Servidor Web Nginx, ferramenta responsável por fornecer as informações ao portal.
+    - Repositório de dados GitHub, onde será alocado o código fonte do sistema.
 
 
 * [AngularJS] - HTML enhanced for web apps!
