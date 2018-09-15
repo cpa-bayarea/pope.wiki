@@ -4,7 +4,7 @@
 
 # Sobre o Projeto
 
-O Projeto tem a finalidade de facilitar o acesso a determinadas informações sobre serviços governamentais para a comunidade.
+O Portal tem a finalidade de facilitar o acesso a determinadas informações sobre serviços do GDF para a comunidade.
 
 > The overriding design goal for Markdown's
 > formatting syntax is to make it as readable
