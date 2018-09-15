@@ -2,6 +2,6 @@
 
 ![POPE - LOGO](https://github.com/cpa-bayarea/pope/blob/dev/static/logo.png)
 
-#### Sprint 0
+#### POPE
   - [Sobre o Projeto](https://github.com/cpa-bayarea/pope/wiki)
   - [Ferramentas Utilizadas](https://github.com/cpa-bayarea/pope/wiki)
