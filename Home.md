@@ -16,18 +16,13 @@ O Portal tem a finalidade de facilitar o acesso a determinadas informações sob
     - Repositório de dados GitHub, onde será alocado o código fonte do sistema.
 
 
-* [AngularJS] - HTML enhanced for web apps!
-* [Ace Editor] - awesome web-based text editor
-* [markdown-it] - Markdown parser done right. Fast and easy to extend.
-* [Twitter Bootstrap] - great UI boilerplate for modern web apps
-* [node.js] - evented I/O for the backend
-* [Express] - fast node.js network app framework [@tjholowaychuk]
-* [Gulp] - the streaming build system
-* [Breakdance](http://breakdance.io) - HTML to Markdown converter
-* [jQuery] - duh
+* [Python3]
+* [Django] - framework para o backend (parte de administração do portal, responsável pela manipulação dos dados)
+* [Boostrap] - para o frontend (parte visual do software)
+* [Nginx] - ferramenta responsável por fornecer as informações ao portal
+* [GitHub] - Repositório de Dados, onde está alocado o código fonte do sistema
+* [Postgre] - Banco de Dados
 
-And of course Dillinger itself is open source with a [public repository][dill]
- on GitHub.
 
 ### Installation
 
