@@ -8,7 +8,7 @@ O Portal tem a finalidade de facilitar o acesso a determinadas informações sob
 
 > O Projeto de Pesquisa se encontra ainda em fase de desenvolvimento
 > e por isso pode apresentar alguns bugs de aplicação. Este projeto
-> é um projeto da CPA BAY-AREA 
+> esta sob licença e supervisão da CPA BAY-AREA 
 > IESB OEST (http://bayareacpa.com.br/).
 
 
