@@ -58,7 +58,7 @@ cd /path/to/project
 cd /path/to/project
 
 ./manage.py test
-
+```
 
 
    [Python3]: <https://www.python.org/>
