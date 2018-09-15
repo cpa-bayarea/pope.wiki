@@ -7,7 +7,7 @@
 O Portal tem a finalidade de facilitar o acesso a determinadas informações sobre serviços do GDF para a comunidade.
 
 > O Projeto de Pesquisa se encontra ainda em fase de desenvolvimento
-> e o código font está no github.
+> e por isso pode apresentar alguns bugs de desenvolvimento.
 
 
 This text you see here is *actually* written in Markdown! To get a feel for Markdown's syntax, type some text into the left window and watch the results in the right.
