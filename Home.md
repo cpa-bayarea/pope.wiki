@@ -8,12 +8,14 @@ O Portal tem a finalidade de facilitar o acesso a determinadas informações sob
 
 > O Projeto de Pesquisa se encontra ainda em fase de desenvolvimento e por isso pode apresentar alguns bugs de aplicação. Este projeto esta sob licença e supervisão  da CPA BAY-AREA IESB OEST (http://bayareacpa.com.br/).
 
-
-This text you see here is *actually* written in Markdown! To get a feel for Markdown's syntax, type some text into the left window and watch the results in the right.
-
 ### Tech
 
-Dillinger uses a number of open source projects to work properly:
+Ferramentas Utilizadas
+    • Linguagem de programação Python – versão 3 – utilizando o framework Django para o backend (parte de administração do portal, responsável pela manipulação dos dados).
+    • Framework Bootstrap – versão 3 – para o frontend (parte visual do software).
+    • Servidor Web Nginx, ferramenta responsável por fornecer as informações ao portal.
+    • Repositório de dados GitHub, onde será alocado o código fonte do sistema.
+
 
 * [AngularJS] - HTML enhanced for web apps!
 * [Ace Editor] - awesome web-based text editor
