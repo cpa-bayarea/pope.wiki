@@ -15,7 +15,7 @@ O Portal tem a finalidade de facilitar o acesso a determinadas informações sob
 * [Bootstrap] e [Materialize] - para o frontend (parte visual do software);
 * [Nginx] - ferramenta responsável por fornecer as informações ao portal;
 * [Postgresql] - Banco de Dados;
-* GitHub - Repositório de Dados, onde está alocado o código fonte do sistema.
+* [GitHub] - Repositório de Dados, onde está alocado o código fonte do sistema.
 
 ### Instalação
 
