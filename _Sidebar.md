@@ -5,3 +5,4 @@
 #### POPE
   - [Sobre o Projeto](https://github.com/cpa-bayarea/pope/wiki)
   - [Ferramentas Utilizadas](https://github.com/cpa-bayarea/pope/wiki)
+  - [Instalação](https://github.com/cpa-bayarea/pope/wiki)
