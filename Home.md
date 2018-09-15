@@ -19,6 +19,8 @@ O Portal tem a finalidade de facilitar o acesso a determinadas informações sob
 
 ### Instalação
 
+Para fazer o clone do projeto https://github.com/cpa-bayarea/pope.git
+
 
 
 
