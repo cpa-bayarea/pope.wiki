@@ -10,21 +10,15 @@ O Portal tem a finalidade de facilitar o acesso a determinadas informações sob
 
 ### Ferramentas Utilizadas
 
-    - Linguagem de programação Python – versão 3 – utilizando o framework Django para o backend (parte de administração do portal, responsável pela manipulação dos dados).
-    - Framework Bootstrap – versão 3 – para o frontend (parte visual do software).
-    - Servidor Web Nginx, ferramenta responsável por fornecer as informações ao portal.
-    - Repositório de dados GitHub, onde será alocado o código fonte do sistema.
+* Python3 - Linguagem principal do sistema;
+* Django - framework para o backend (parte de administração do portal, responsável pela manipulação dos dados);
+* Boostrap - para o frontend (parte visual do software);
+* Nginx - ferramenta responsável por fornecer as informações ao portal;
+* Postgre - Banco de Dados;
+* GitHub - Repositório de Dados, onde está alocado o código fonte do sistema.
 
 
-* [Python3]
-* [Django] - framework para o backend (parte de administração do portal, responsável pela manipulação dos dados)
-* [Boostrap] - para o frontend (parte visual do software)
-* [Nginx] - ferramenta responsável por fornecer as informações ao portal
-* [GitHub] - Repositório de Dados, onde está alocado o código fonte do sistema
-* [Postgre] - Banco de Dados
-
-
-### Installation
+### Instalação
 
 Dillinger requires [Node.js](https://nodejs.org/) v4+ to run.
 
