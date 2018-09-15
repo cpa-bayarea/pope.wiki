@@ -17,12 +17,43 @@ O Portal tem a finalidade de facilitar o acesso a determinadas informações sob
 * [Postgresql] - Banco de Dados;
 * [GitHub] - Repositório de Dados, onde está alocado o código fonte do sistema.
 
-### Instalação
+# Instalação
 
 Para fazer o clone do projeto: git clone https://github.com/cpa-bayarea/pope.git
 
-#### a
+## Virtualenv
 
+O virtualenv do python isola as dependências de cada `ambiente` criado por ele, aconselha-se seu uso para esse projeto.
+
+> Ver mais: [virtualenv](https://virtualenv.pypa.io/en/stable/)
+
+
+## Para instalar as dependências do projeto
+
+```bash
+./setup.py install
+
+```
+
+## Para rodar a aplicação local
+
+A aplicação, por default, fica disponível em `localhost:8000`
+
+```bash
+
+cd /path/to/project
+
+./manage.py runserver
+
+```
+
+## Para rodar os testes
+
+```bash
+
+cd /path/to/project
+
+./manage.py test
 
 
 
