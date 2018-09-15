@@ -12,7 +12,7 @@ O Portal tem a finalidade de facilitar o acesso a determinadas informações sob
 
 * [Python3] - Linguagem principal do sistema;
 * [Django] - framework para o backend (parte de administração do portal, responsável pela manipulação dos dados);
-* [Bootstrap] e [Materialize] - para o frontend (parte visual do software);
+* [Materialize] - para o frontend (parte visual do software);
 * [Nginx] - ferramenta responsável por fornecer as informações ao portal;
 * [Postgresql] - Banco de Dados;
 * [GitHub] - Repositório de Dados, onde está alocado o código fonte do sistema.
