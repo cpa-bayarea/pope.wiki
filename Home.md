@@ -11,10 +11,10 @@ O Portal tem a finalidade de facilitar o acesso a determinadas informações sob
 ### Ferramentas Utilizadas
 
 * [Python3] - Linguagem principal do sistema;
-* Django - framework para o backend (parte de administração do portal, responsável pela manipulação dos dados);
-* Boostrap e Materialize - para o frontend (parte visual do software);
-* Nginx - ferramenta responsável por fornecer as informações ao portal;
-* Postgre - Banco de Dados;
+* [Django] - framework para o backend (parte de administração do portal, responsável pela manipulação dos dados);
+* [Boostrap] e [Materialize] - para o frontend (parte visual do software);
+* [Nginx] - ferramenta responsável por fornecer as informações ao portal;
+* [Postgresql] - Banco de Dados;
 * GitHub - Repositório de Dados, onde está alocado o código fonte do sistema.
 
 ### Instalação
@@ -23,18 +23,12 @@ O Portal tem a finalidade de facilitar o acesso a determinadas informações sob
 
 
    [Python3]: <https://www.python.org/>
-   [git-repo-url]: <https://github.com/joemccann/dillinger.git>
-   [john gruber]: <http://daringfireball.net>
-   [df1]: <http://daringfireball.net/projects/markdown/>
-   [markdown-it]: <https://github.com/markdown-it/markdown-it>
-   [Ace Editor]: <http://ace.ajax.org>
-   [node.js]: <http://nodejs.org>
-   [Twitter Bootstrap]: <http://twitter.github.com/bootstrap/>
-   [jQuery]: <http://jquery.com>
-   [@tjholowaychuk]: <http://twitter.com/tjholowaychuk>
-   [express]: <http://expressjs.com>
-   [AngularJS]: <http://angularjs.org>
-   [Gulp]: <http://gulpjs.com>
+   [Django]: <https://www.djangoproject.com/>
+   [Bootstrap]: <https://getbootstrap.com/>
+   [Materialize]: <https://materializecss.com/>
+   [Nginx]: <https://www.nginx.com/resources/wiki/>
+   [Postgresql]: <https://www.postgresql.org/>
+   [GitHub]: <https://github.com/cpa-bayarea/pope>
 
    [PlDb]: <https://github.com/joemccann/dillinger/tree/master/plugins/dropbox/README.md>
    [PlGh]: <https://github.com/joemccann/dillinger/tree/master/plugins/github/README.md>
