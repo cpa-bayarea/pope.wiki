@@ -10,7 +10,7 @@ O Portal tem a finalidade de facilitar o acesso a determinadas informações sob
 
 ### Ferramentas Utilizadas
 
-* Python3 - Linguagem principal do sistema;
+* [Python3] - Linguagem principal do sistema;
 * Django - framework para o backend (parte de administração do portal, responsável pela manipulação dos dados);
 * Boostrap e Materialize - para o frontend (parte visual do software);
 * Nginx - ferramenta responsável por fornecer as informações ao portal;
