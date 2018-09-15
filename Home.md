@@ -6,11 +6,7 @@
 
 O Portal tem a finalidade de facilitar o acesso a determinadas informações sobre serviços do GDF para a comunidade.
 
-> O Projeto de Pesquisa se encontra ainda em fase de desenvolvimento
-> e por isso pode apresentar alguns bugs de aplicação. Este projeto
-> esta sob licença e supervisão 
-> da CPA BAY-AREA 
-> IESB OEST (http://bayareacpa.com.br/).
+> O Projeto de Pesquisa se encontra ainda em fase de desenvolvimento e por isso pode apresentar alguns bugs de aplicação. Este projeto esta sob licença e supervisão  da CPA BAY-AREA IESB OEST (http://bayareacpa.com.br/).
 
 
 This text you see here is *actually* written in Markdown! To get a feel for Markdown's syntax, type some text into the left window and watch the results in the right.
