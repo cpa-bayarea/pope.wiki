@@ -36,7 +36,7 @@ O virtualenv do python isola as dependências de cada `ambiente` criado por ele,
 
 ```bash
 ./setup.py install
-
+pip install -r requirements.txt
 ```
 
 ## Para rodar a aplicação local
