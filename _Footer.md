@@ -1,1 +1,1 @@
-####2018 - Desenvolvido por IESB - Centro de Práticas acadêmicas BayArea
+2018 - Desenvolvido por IESB - Centro de Práticas Acadêmicas BayArea
