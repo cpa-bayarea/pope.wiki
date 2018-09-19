@@ -28,6 +28,10 @@ git clone https://github.com/cpa-bayarea/pope.git
 ## Virtualenv
 
 O virtualenv do python isola as dependências de cada `ambiente` criado por ele, aconselha-se seu uso para esse projeto.
+```bash
+cd /path/to/project
+virtualenv ENV
+```
 
 > Ver mais: [virtualenv](https://virtualenv.pypa.io/en/stable/)
 
