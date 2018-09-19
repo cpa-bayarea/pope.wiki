@@ -30,7 +30,8 @@ git clone https://github.com/cpa-bayarea/pope.git
 O virtualenv do python isola as dependências de cada `ambiente` criado por ele, aconselha-se seu uso para esse projeto.
 ```bash
 cd /path/to/project
-virtualenv ENV
+virtualenv env
+source env/bin/activate
 ```
 
 > Ver mais: [virtualenv](https://virtualenv.pypa.io/en/stable/)
@@ -40,7 +41,7 @@ virtualenv ENV
 
 ```bash
 ./setup.py install
-pip install -r requirements.txt
+pip3 install -r requirements.txt
 ```
 
 ## Para rodar a aplicação local
