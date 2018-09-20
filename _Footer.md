@@ -1,1 +1,1 @@
-2018 - Desenvolvido por IESB - Centro de Práticas Acadêmicas BayArea
+2018 - Desenvolvido por IESB - Centro de Práticas Acadêmicas BayArea ![POPE - LOGO](https://github.com/cpa-bayarea/pope/blob/dev/static/logo.png)
