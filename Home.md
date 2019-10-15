@@ -1,6 +1,6 @@
 # POPE 
   
-Portal de Pesquisas para o Tribunal de Justiça do Distrito Federal e Territórios (TJDFT)
+Portal de Pesquisas POPE
 
 # Sobre o Projeto
 
